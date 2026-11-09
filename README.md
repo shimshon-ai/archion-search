@@ -5,6 +5,6 @@
 отбор фрагментов с цитатами и ссылками).
 
 Доступ — по персональному токену, который выдаёт администратор.
-Установка и проверка — **[ONBOARDING.md](ONBOARDING.md)** (русский) · **[ONBOARDING.he.md](ONBOARDING.he.md)** (עברית).
+Установка и проверка — **[ONBOARDING.md](ONBOARDING.md)** (русский) · **[ONBOARDING.he.md](ONBOARDING.he.md)** (עברית) · **[ONBOARDING.en.md](ONBOARDING.en.md)** (English).
 
 Все права защищены. Вопросы — support@shimshon.ai.
