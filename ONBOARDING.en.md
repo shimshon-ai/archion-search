@@ -82,7 +82,7 @@ The token is personal: do not forward it, do not keep it in shared documents and
 Two extra lines in the example improve the experience:
 
 - **`model`, the Opus 5.5 model.** Searching the archive is work in several rounds: formulate, check, rephrase, select. A strong model does it noticeably better. This setting makes Opus 5.5 the default model in all conversations. Opus uses up the subscription limit faster; you can keep the default model and pick Opus 5.5 in the model switcher only for searching.
-- **`permissions`, no confirmation on every search.** The permissions pre-approve only the plugin's two tools, `search_archive` and `resolve_unit`, which only read the archive, and the two plugin update commands. All other actions by Claude will still ask for confirmation.
+- **`permissions`, no confirmation on every search.** The permissions pre-approve only the plugin's three tools, `search_archive`, `list_units` and `resolve_unit`, which only read the archive, and the two plugin update commands. All other actions by Claude will still ask for confirmation.
 
 ## Step 2. Installing the plugin
 
@@ -148,4 +148,4 @@ After updating, fully quit and reopen the app.
 
 ## How it works
 
-The plugin installs two things. The first is a connection to our MCP server: it searches the archive of Michael Laitman's talks (about 1.6 million fragments) with the tools `search_archive` and `resolve_unit`. The second is the method Claude follows when searching: it expands the query, evaluates the results, rephrases, searches in Hebrew when needed and selects the best fragments. The keys to the database live only on the server; your token is just a pass to it.
+The plugin installs two things. The first is a connection to our MCP server: it searches the archive of Michael Laitman's talks (about 1.6 million fragments) with the tools `search_archive` and `resolve_unit`, and when only the period is known it lists the recordings for a date range (`list_units`). The second is the method Claude follows when searching: it expands the query, evaluates the results, rephrases, searches in Hebrew when needed and selects the best fragments. The keys to the database live only on the server; your token is just a pass to it.
