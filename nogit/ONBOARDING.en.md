@@ -76,7 +76,7 @@ Windows, PowerShell:
 
 If you are installing it yourself in a regular terminal, outside Claude Code, write `claude` instead of the variable.
 
-Each command replies with a line containing `Successfully`. The installation is shared between the terminal and the app. No GitHub account is needed; the source is public.
+Each command replies with a ✔ line: `Successfully` on first installation, `already` on a repeat. A ✘ line means an error; see Troubleshooting. The installation is shared between the terminal and the app. No GitHub account is needed; the source is public.
 
 ## Step 3. Fully quit and reopen
 
@@ -104,7 +104,8 @@ If the permission from step 1 is in place, Claude will not ask for confirmation 
 | Error 401 or unauthorized | The token was not read. Check settings.json: quotes, stray spaces, valid JSON. Reopen the app. If that does not help, ask for a new token |
 | Message `Update required` or `Update available` | Reply "yes" and Claude will update it itself. Then fully quit and reopen the app |
 | At step 2: `Invalid marketplace schema from URL: plugins.0.source: Invalid input` | The command was run by an old version of Claude Code, which cannot install a plugin from a zip file. Go back to step 0 and run the commands through `CLAUDE_CODE_EXECPATH`, not through `claude` |
-| At step 2: `Marketplace 'archion' is already installed` | The source was connected earlier. Run the second command or the update commands |
+| At step 2: `Cannot add marketplace "archion": its source doesn't match…` | You already have the earlier source connected, through git, and the plugin is installed. Nothing needs changing: go to step 4 |
+| At step 2: `already on disk` or `already installed` | This is a repeat installation, all good |
 
 ## Updating
 
