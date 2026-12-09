@@ -69,9 +69,7 @@ Add the `env` key to it. If the file already exists, add the key without removin
   "model": "claude-opus-5-5",
   "permissions": {
     "allow": [
-      "mcp__plugin_archion-search_archion",
-      "Bash(claude plugin marketplace update archion)",
-      "Bash(claude plugin update archion-search@archion)"
+      "mcp__plugin_archion-search_archion"
     ]
   }
 }
@@ -82,7 +80,7 @@ The token is personal: do not forward it, do not keep it in shared documents and
 Two extra lines in the example improve the experience:
 
 - **`model`, the Opus 5.5 model.** Searching the archive is work in several rounds: formulate, check, rephrase, select. A strong model does it noticeably better. This setting makes Opus 5.5 the default model in all conversations. Opus uses up the subscription limit faster; you can keep the default model and pick Opus 5.5 in the model switcher only for searching.
-- **`permissions`, no confirmation on every search.** The permissions pre-approve only the plugin's three tools, `search_archive`, `list_units` and `resolve_unit`, which only read the archive, and the two plugin update commands. All other actions by Claude will still ask for confirmation.
+- **`permissions`, no confirmation on every search.** The permissions pre-approve only the plugin's three tools, `search_archive`, `list_units` and `resolve_unit`, which only read the archive. All other actions by Claude will still ask for confirmation.
 
 ## Step 2. Installing the plugin
 

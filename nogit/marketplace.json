@@ -13,8 +13,8 @@
       "name": "archion-search",
       "source": {
         "source": "archive",
-        "url": "https://raw.githubusercontent.com/shimshon-ai/archion-search/main/nogit/archion-search-1.3.0.zip",
-        "sha256": "f5488d97b6b8b6670c063d65f0399ca610e9e6aa2d031198c9aab4abbec6dd76"
+        "url": "https://raw.githubusercontent.com/shimshon-ai/archion-search/main/nogit/archion-search-1.3.1.zip",
+        "sha256": "3fe90267e4cfebea8600b9d228eaa74adaed1817d5891f34835a1198154dae53"
       },
       "description": "Агентный поиск по архиву бесед М. Лайтмана: MCP-подключение к серверу archion (search_archive, list_units, resolve_unit) + скилл-методика: расширение запроса, температурная модель языка, петля переформулировок, приём ru+he, фильтры под задачу",
       "author": {
@@ -29,7 +29,7 @@
         "qdrant",
         "mcp"
       ],
-      "version": "1.3.0"
+      "version": "1.3.1"
     }
   ]
 }

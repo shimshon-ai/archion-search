@@ -69,9 +69,7 @@ git הוא כלי חינמי להורדת קוד. Claude Code צריך אותו 
   "model": "claude-opus-5-5",
   "permissions": {
     "allow": [
-      "mcp__plugin_archion-search_archion",
-      "Bash(claude plugin marketplace update archion)",
-      "Bash(claude plugin update archion-search@archion)"
+      "mcp__plugin_archion-search_archion"
     ]
   }
 }
@@ -82,7 +80,7 @@ git הוא כלי חינמי להורדת קוד. Claude Code צריך אותו 
 שתי השורות הנוספות בדוגמה משפרות את העבודה:
 
 - **`model` — מודל Opus 5.5.** החיפוש בארכיון הוא עבודה של כמה סבבים: לנסח, לבדוק, לנסח מחדש ולבחור. מודל חזק עושה אותה טוב יותר באופן מורגש. ההגדרה הופכת את Opus 5.5 לברירת המחדל בכל השיחות. Opus מנצל את מכסת המנוי מהר יותר; אפשר גם להשאיר את ברירת המחדל ולבחור Opus 5.5 בבורר המודלים רק לחיפוש.
-- **`permissions` — בלי לחיצות אישור בכל חיפוש.** ההרשאות מאשרות מראש רק את שלושת הכלים של התוסף, `search_archive`, `list_units` ו-`resolve_unit`, שרק קוראים מהארכיון, ואת שתי פקודות העדכון של התוסף. שאר הפעולות של Claude ימשיכו לבקש אישור כרגיל.
+- **`permissions` — בלי לחיצות אישור בכל חיפוש.** ההרשאות מאשרות מראש רק את שלושת הכלים של התוסף, `search_archive`, `list_units` ו-`resolve_unit`, שרק קוראים מהארכיון. שאר הפעולות של Claude ימשיכו לבקש אישור כרגיל.
 
 ## שלב 2. התקנת התוסף
 
