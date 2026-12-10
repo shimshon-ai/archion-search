@@ -6,5 +6,6 @@
 
 Доступ — по персональному токену, который выдаёт администратор.
 Установка и проверка — **[ONBOARDING.md](ONBOARDING.md)** (русский) · **[ONBOARDING.he.md](ONBOARDING.he.md)** (עברית) · **[ONBOARDING.en.md](ONBOARDING.en.md)** (English).
+Работает и в Codex (OpenAI): раздел «Codex» в тех же инструкциях.
 
 Все права защищены. Вопросы — support@shimshon.ai.
