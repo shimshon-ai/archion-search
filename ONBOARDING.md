@@ -149,7 +149,7 @@ New-Item -ItemType Directory -Force "$env:USERPROFILE\.codex\skills\archion-sear
 Invoke-WebRequest https://raw.githubusercontent.com/shimshon-ai/archion-search/main/plugin/skills/archion-search/SKILL.md -OutFile "$env:USERPROFILE\.codex\skills\archion-search\SKILL.md" -UseBasicParsing
 ```
 
-Проверь, что в скачанном файле есть строка `skill_version:`. Если в твоём списке навыков archion-search уже есть в другой папке (в папке проекта, из плагина), второй копии не делай: скачай файл поверх каждой прежней. Иначе Codex увидит две методики разных версий.
+Проверь, что в скачанном файле есть строка `skill_version:`. Если в твоём списке навыков archion-search есть ещё и в другой папке (в папке проекта, из плагина), скачай файл и поверх каждой такой копии: Codex видит все копии, и они должны быть одной версии.
 
 **4. Завершение.** Удали файл с токеном из рабочей папки. Скажи пользователю полностью закрыть приложение, а не только окно (в терминале — выйти из Codex), открыть заново и в новом разговоре задать проверочный вопрос из шага 4. Успех выглядит так же: два–четыре обращения к `search_archive` с переформулировками, фрагменты с цитатами и ссылками.
 

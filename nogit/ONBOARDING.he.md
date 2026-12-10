@@ -132,7 +132,7 @@ New-Item -ItemType Directory -Force "$env:USERPROFILE\.codex\skills\archion-sear
 Invoke-WebRequest https://raw.githubusercontent.com/shimshon-ai/archion-search/main/plugin/skills/archion-search/SKILL.md -OutFile "$env:USERPROFILE\.codex\skills\archion-search\SKILL.md" -UseBasicParsing
 ```
 
-בדוק שבקובץ שהורד יש שורה `skill_version:`. אם archion-search כבר מופיע ברשימת הכישורים שלך בתיקייה אחרת (בתיקיית פרויקט, מתוך תוסף), אל תיצור עותק שני: הורד את הקובץ מעל כל עותק קיים. אחרת Codex יראה שתי שיטות חיפוש בגרסאות שונות.
+בדוק שבקובץ שהורד יש שורה `skill_version:`. אם archion-search מופיע ברשימת הכישורים שלך גם בתיקייה אחרת (בתיקיית פרויקט, מתוך תוסף), הורד את הקובץ גם מעל כל עותק כזה: Codex רואה את כל העותקים, והם צריכים להיות באותה גרסה.
 
 **4. סיום.** מחק את קובץ הטוקן מתיקיית העבודה. אמור למשתמש לסגור את האפליקציה לגמרי, לא רק את החלון (בטרמינל — לצאת מ-Codex), לפתוח אותה מחדש ולכתוב בשיחה חדשה את שאלת הבדיקה משלב 4. הצלחה נראית אותו דבר: שתיים עד ארבע פניות ל-`search_archive` עם ניסוחים חדשים, וקטעים עם ציטוטים וקישורים.
 

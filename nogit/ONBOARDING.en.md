@@ -132,7 +132,7 @@ New-Item -ItemType Directory -Force "$env:USERPROFILE\.codex\skills\archion-sear
 Invoke-WebRequest https://raw.githubusercontent.com/shimshon-ai/archion-search/main/plugin/skills/archion-search/SKILL.md -OutFile "$env:USERPROFILE\.codex\skills\archion-search\SKILL.md" -UseBasicParsing
 ```
 
-Check that the downloaded file contains a `skill_version:` line. If archion-search is already in your skills list in another folder (a project folder, a plugin), do not make a second copy: download the file over each existing one. Otherwise Codex will see two methodologies of different versions.
+Check that the downloaded file contains a `skill_version:` line. If archion-search is also in your skills list in another folder (a project folder, a plugin), download the file over each such copy too: Codex sees all copies, and they must be the same version.
 
 **4. Finish.** Delete the token file from the working folder. Tell the user to fully quit the app, not just close the window (in the terminal, exit Codex), reopen it and ask the check question from step 4 in a new conversation. Success looks the same: two to four calls to `search_archive` with reformulations, fragments with quotes and links.
 
