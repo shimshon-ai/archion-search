@@ -2,10 +2,10 @@
   "mcpServers": {
     "archion": {
       "type": "http",
-      "url": "${ARCHION_MCP_URL:-https://ai.kabacademy.com/archion-mcp/mcp}",
+      "url": "${ARCHION_MCP_URL:-https://archionsearch.kabacademy.com/mcp}",
       "headers": {
-        "Authorization": "Bearer ${ARCHION_MCP_TOKEN}",
-        "X-Archion-Plugin": "1.3.2"
+        "X-Archion-Token": "${ARCHION_MCP_TOKEN:-}",
+        "X-Archion-Plugin": "1.4.0"
       }
     }
   }

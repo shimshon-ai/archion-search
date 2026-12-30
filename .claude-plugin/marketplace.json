@@ -1,7 +1,7 @@
 {
   "name": "archion",
   "metadata": {
-    "description": "Поиск по архиву бесед М. Лайтмана (1.6M фрагментов) через remote MCP-сервер archion; доступ по персональному токену"
+    "description": "Поиск по архиву бесед М. Лайтмана (1.6M фрагментов) через remote MCP-сервер archion; вход почтой (Google) или по персональному токену"
   },
   "owner": {
     "name": "Israel Shimshon",
