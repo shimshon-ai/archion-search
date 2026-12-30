@@ -151,13 +151,11 @@ url = "https://archionsearch.kabacademy.com/mcp"
 
 - אם השרת שלנו כבר רשום שם (‎`[mcp_servers.archion]`‎, או הכתובת `ai.kabacademy.com/archion-mcp` בשם אחר), אל תוסיף רשומה שנייה. אם ברשומה הקיימת יש טוקן, השאר אותה כמו שהיא: עם טוקן תקף לא צריך להיכנס. אם החיפוש לא עובד איתה, ראה בפרק "תקלות" את השורה על שגיאה 401 ב-Codex. אם אין בה טוקן, שנה אותה לפי הדוגמה שלמעלה.
 - אם בתיקיית העבודה יש קובץ `archion-token-*.txt`, המשתמש קיבל טוקן במקום כניסה דרך Google. אז הרשומה היא (אם יש רשומה קודמת, החלף אותה):
-
   ```toml
   [mcp_servers.archion]
   url = "https://ai.kabacademy.com/archion-mcp/mcp"
   http_headers = { "Authorization" = "Bearer הטוקן-שלך" }
   ```
-
   אל תדפיס את הטוקן בצ'אט. מחק את הקובץ שלו אחרי שבדקת שהטוקן נרשם.
 - את התוסף משלב 2 לא מתקינים ב-Codex, הוא מיועד ל-Claude Code.
 
